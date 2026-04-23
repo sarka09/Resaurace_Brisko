@@ -1,0 +1,383 @@
+html { box-sizing: border-box; }
+*, ::before, ::after { box-sizing: inherit; }
+
+:root {
+  --color-primary: #ec5600;
+  --color-primary-dark: #db5000;
+  --color-secondary: #4d592b;
+  --color-secondary-dark: #414536;
+  --color-secondary-light: #adb29e;
+  --color-secondary-bright: #e2e4d9;
+  --color-section-bg: #f5f5f1;
+  --color-text: #172126;
+  --color-footer-bg: #2c2f24;
+
+  --radius: 12px;
+}
+
+body{
+  font-family: "DM Sans", sans-serif;
+  font-size: 1.125rem;
+  line-height: 1.4;
+  color : var(--color-text);
+  margin: 0;
+}
+
+.container{
+  max-width: 540px;
+  margin-inline: auto;
+  padding-inline: 20px;
+}
+
+section, footer{
+  padding-block: 50px;
+}
+
+h1{
+  font-family: "Playfair Display", serif;
+  font-size: 3.5rem;
+  font-weight: 400;
+  line-height: 1;
+  margin: 0;
+  
+}
+
+h2{
+  font-family: "Playfair Display", serif;
+  font-size: 2.5rem;
+  font-weight: 500;
+  line-height: 1.2;
+  margin: 0;
+  text-align: left;
+  margin-bottom: 40px;
+}
+
+h3{
+  font-family: "DM Sans", sans-serif;
+  font-size: 1.5rem;
+  font-weight: 600;
+  line-height: 1.2;
+  margin: 0;
+}
+
+.button{
+  display: inline-block;
+  padding: 15px 30px;
+  font-size: 1rem;
+  font-weight: 600;
+  text-decoration: none;
+  color: white;
+  background-color: var(--color-primary);
+  border-radius: 100vw;
+}
+
+.button:hover{
+  background-color: var(--color-primary-dark);
+}
+
+.header{
+  padding-top: 20px;
+  padding-bottom: 20px;
+}
+
+.header .container{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.logo{
+  height: 35px;
+  width: auto;
+}
+
+.nav__link{
+  display: inline-block;
+  padding: 10px 15px;
+  font-size: 1.25rem;
+  font-weight: 500;
+  text-decoration: none;
+  color: var(--color-secondary-dark);
+  border-radius: 100vw;
+}
+
+.nav__link:hover{
+  background-color: var(--color-secondary-bright);
+}
+
+/* Hero sekce */
+
+.hero{
+  background-image: url(images/hero.jpg);
+  background-size: cover;
+  background-position: center;
+  text-align: center;
+  padding-block: 100px;
+}
+
+.hero__text{
+  margin-top: 30px;
+  margin-bottom: 30px;
+  font-size: 1.125rem;
+}
+
+/* Jídelní lístek */
+
+.menu-list{
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.menu-section h2{
+  text-align: center;
+}
+
+.card{
+  padding: 30px 20px;
+  text-align: center;
+  border: 1px solid var(--color-secondary-bright);
+  border-radius: var(--radius);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.card h3{
+  color: var(--color-secondary);
+}
+
+.card a{
+  color: var(--color-primary);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.card a:hover{
+  text-decoration: underline;
+}
+
+/* Rozvoz jidla */
+
+.delivery{
+  background-color: var(--color-section-bg);
+}
+
+.delivery__image{
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: var(--radius);
+  max-width: none;
+  margin-bottom: 40px;
+}
+
+.delivery__list{
+  list-style: none;
+  padding: 0;
+  margin-block: 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.delivery__list li{
+  display: flex;
+  gap: 15px;
+  align-items: center;
+  font-size: 1.25rem;
+  line-height: 1.4;
+  font-weight: 500;
+  color: var(--color-secondary-dark);
+}
+
+.delivery__list img{
+  width: 40px;
+  height: 40px;
+  flex-shrink: 0;
+}
+
+
+/* Paticka */
+
+.footer{
+  background-color: var(--color-footer-bg);
+  color: var(--color-secondary-light);
+  text-align: left;
+}
+
+.footer__logo{
+  height: 40px;
+  margin-bottom: 20px;
+  display: block;
+}
+
+.footer__info p{
+  margin-bottom: 20px;
+  margin-top: 0;
+}
+
+.footer__links{
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  margin-block: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-bottom: 20px;
+  justify-content: flex-start;
+}
+
+.footer__links a{
+  color: var(--color-secondary-bright);
+  text-decoration: underline;
+  display: inline-block;
+  padding: 5px;
+}
+
+.copyright{
+  font-size: 0.9rem;
+  margin-top: 0px;
+}
+
+@media (min-width: 768px) {
+  .container{
+    max-width: 1100px;
+  }
+
+  section, footer{
+    padding-block: 80px;
+  }
+
+  .header .container{
+    flex-direction: row;
+    justify-content: space-between;
+  }
+
+  h1{
+    font-size: 4rem;
+  }
+
+  h2{
+    font-size: 3rem;
+  }
+
+  .hero{padding-block: 120px;}
+
+  .hero__text{font-size: 1.25rem;}
+
+  .button{
+    padding: 20px 40px;
+    font-size: 1.125rem;
+  }
+
+  .nav__link{
+    padding: 10px 20px;
+  }
+
+  .menu-list{
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
+  .card{
+      width: calc((100% - 30px) / 2);
+  }
+
+  .delivery .container{
+    display: flex; 
+    flex-direction: row;
+    gap: 60px;
+    align-items: center;
+  }
+
+  picture, .delivery__image{
+    flex: 1;
+    width: 100%;
+    max-width: none;
+    display: block;
+  }
+
+  .delivery__image{
+    width: 100% !important;
+    flex: 1;
+    text-align: center;
+    height: auto;
+    margin-bottom: 0;
+  }
+
+  .delivery__image, .delivery__content{
+   width: 50%;
+   max-width: none;
+   margin: 0;
+  }
+
+  .delivery__content{
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    gap: 40px;
+    text-align: left;
+    align-items: flex-start;
+  }
+
+  .delivery__list{
+    margin: 0;
+  }
+
+  .delivery__content h2{
+    text-align: left;;
+    width: 100%;
+  }
+
+  .footer .container{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-start;
+  }
+
+}
+
+@media(min-width: 1100px) {
+
+  h1{
+    font-size: 5rem;
+  }
+
+  h2{
+    font-size: 3.5rem;
+  }
+
+  .hero{
+    padding-block: 150px;
+  }
+
+  .nav__link{
+    padding: 15px 30px;
+  }
+
+  .menu-list{
+    flex-wrap: nowrap;
+  }
+
+  .card{
+    width: 25%;
+  }
+
+  h1{
+    font-size: 5rem;
+  }
+
+  h2{
+    font-size: 3.5rem;
+  }
+
+  .logo{
+    height: 45px;
+  }
+
+}
